@@ -129,3 +129,4 @@ npm run build   # build de produção
 npm run start   # servir build
 npm run lint    # lint
 ```
+"# PlaquinhaSystem" 
